@@ -1,0 +1,38 @@
+###
+
+##GET http://localhost:5005/odata/v4/catalog/Orders
+#GET http://localhost:5005/odata/v4/catalog/OrderItems
+#
+
+#POST http://localhost:5005/odata/v4/catalog/Orders?$expand=items
+#Content-Type: application/json
+
+#{
+#    "ID": "1010",
+#    "orderDate":"2026-01-23",
+#    "status":"Open",
+#    "totalAmount":100.00,
+#    "createdBy":"madhuri",
+#    "items":[
+#        {
+#            "ID": "1010",
+#            "order_ID": "1010",
+#            "product":"OnePlus",
+#            "quantity": 5,
+#            "price": 24999.00
+#        }
+#    ]
+#}
+## Authentication
+
+#GET http://localhost:5005/odata/v4/Restricted/Orders
+#Authorization:Basic admin
+
+## For hiding the fields
+#GET http://localhost:5005/odata/v4/catalog/OrderItems
+
+# for searching 
+#GET http://localhost:5005/odata/v4/catalog/Orders?$search=Shipped
+
+#for sorting 
+GET http://localhost:5005/odata/v4/catalog/OrderItems

@@ -1,0 +1,8 @@
+ID,orderDate,status,totalAmount,createdBy
+
+
+1001,2026-01-10,Completed,998.00,Madhuri
+1002,2026-01-12,Pending,1299.00,Madhuri
+1003,2026-01-15,Shipped,2397.00,Madhuri
+1004,2026-01-18,Completed,2499.00,Madhuri
+1005,2026-01-20,Processing,6998.00,Madhuri
